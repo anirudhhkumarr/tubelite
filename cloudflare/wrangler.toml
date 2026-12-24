@@ -1,0 +1,14 @@
+name = "litetube-gateway"
+main = "worker.js"
+compatibility_date = "2024-09-01"
+
+[observability]
+enabled = true
+
+[[ratelimits]]
+name = "RATE_LIMITER"
+namespace_id = "1001"
+
+[ratelimits.simple]
+limit = 60
+period = 60
